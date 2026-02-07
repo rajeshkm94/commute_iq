@@ -1,0 +1,50 @@
+{
+  "@@locale": "zh",
+  "@@last_modified": "2026-02-04T00:00:00.000Z",
+  
+  "appName": "CommuteIQ",
+  "tagline": "智能通勤，智能储蓄",
+  "welcomeTitle": "欢迎使用 CommuteIQ",
+  "welcomeSubtitle": "您的人工智能通勤成本分析器",
+  
+  "getStarted": "开始",
+  "next": "下一步",
+  "back": "返回",
+  "skip": "跳过",
+  "done": "完成",
+  "cancel": "取消",
+  "save": "保存",
+  "delete": "删除",
+  "edit": "编辑",
+  "add": "添加",
+  "confirm": "确认",
+  
+  "onboardingStep1Title": "跟踪您的路线",
+  "onboardingStep1Desc": "添加您的每日通勤路线，让我们计算实际旅行成本。",
+  "onboardingStep2Title": "比较车辆",
+  "onboardingStep2Desc": "添加您的车辆或交通方式以并排比较成本。",
+  "onboardingStep3Title": "AI 推荐",
+  "onboardingStep3Desc": "获取智能建议以节省资金。",
+  
+  "dashboard": "仪表板",
+  "routes": "路线",
+  "vehicles": "车辆",
+  "calculator": "计算器",
+  "history": "历史",
+  "settings": "设置",
+  
+  "addRoute": "添加路线",
+  "addVehicle": "添加车辆",
+  "calculate": "计算",
+  "viewResults": "查看结果",
+  
+  "monthlyCost": "月成本",
+  "yearlyCost": "年成本",
+  "savings": "储蓄",
+  "distance": "距离",
+  
+  "error": "错误",
+  "success": "成功",
+  "loading": "加载中...",
+  "noData": "无数据"
+}

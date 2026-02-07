@@ -1,0 +1,50 @@
+{
+  "@@locale": "es",
+  "@@last_modified": "2026-02-04T00:00:00.000Z",
+  
+  "appName": "CommuteIQ",
+  "tagline": "Viaje Inteligente, Ahorros Inteligentes",
+  "welcomeTitle": "Bienvenido a CommuteIQ",
+  "welcomeSubtitle": "Tu analizador de costos de viaje con IA",
+  
+  "getStarted": "Comenzar",
+  "next": "Siguiente",
+  "back": "Atrás",
+  "skip": "Omitir",
+  "done": "Hecho",
+  "cancel": "Cancelar",
+  "save": "Guardar",
+  "delete": "Eliminar",
+  "edit": "Editar",
+  "add": "Agregar",
+  "confirm": "Confirmar",
+  
+  "onboardingStep1Title": "Rastrea Tus Rutas",
+  "onboardingStep1Desc": "Agrega tus rutas diarias de viaje y calculamos el costo real.",
+  "onboardingStep2Title": "Compara Vehículos",
+  "onboardingStep2Desc": "Agrega tus vehículos o modos de transporte para comparar costos.",
+  "onboardingStep3Title": "Recomendaciones de IA",
+  "onboardingStep3Desc": "Obtén recomendaciones inteligentes para ahorrar dinero.",
+  
+  "dashboard": "Panel",
+  "routes": "Rutas",
+  "vehicles": "Vehículos",
+  "calculator": "Calculadora",
+  "history": "Historial",
+  "settings": "Configuración",
+  
+  "addRoute": "Agregar Ruta",
+  "addVehicle": "Agregar Vehículo",
+  "calculate": "Calcular",
+  "viewResults": "Ver Resultados",
+  
+  "monthlyCost": "Costo Mensual",
+  "yearlyCost": "Costo Anual",
+  "savings": "Ahorros",
+  "distance": "Distancia",
+  
+  "error": "Error",
+  "success": "Éxito",
+  "loading": "Cargando...",
+  "noData": "Sin datos"
+}

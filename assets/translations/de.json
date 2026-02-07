@@ -1,0 +1,50 @@
+{
+  "@@locale": "de",
+  "@@last_modified": "2026-02-04T00:00:00.000Z",
+  
+  "appName": "CommuteIQ",
+  "tagline": "Intelligentes Pendeln, Intelligentes Sparen",
+  "welcomeTitle": "Willkommen bei CommuteIQ",
+  "welcomeSubtitle": "Ihr KI-gestützter Pendelkostenanalyzer",
+  
+  "getStarted": "Loslegen",
+  "next": "Weiter",
+  "back": "Zurück",
+  "skip": "Überspringen",
+  "done": "Fertig",
+  "cancel": "Abbrechen",
+  "save": "Speichern",
+  "delete": "Löschen",
+  "edit": "Bearbeiten",
+  "add": "Hinzufügen",
+  "confirm": "Bestätigen",
+  
+  "onboardingStep1Title": "Verfolgen Sie Ihre Routen",
+  "onboardingStep1Desc": "Fügen Sie Ihre täglichen Pendelrouten hinzu und berechnen Sie die tatsächlichen Kosten.",
+  "onboardingStep2Title": "Fahrzeuge Vergleichen",
+  "onboardingStep2Desc": "Fügen Sie Ihre Fahrzeuge oder Verkehrsmittel hinzu, um Kosten zu vergleichen.",
+  "onboardingStep3Title": "KI-Empfehlungen",
+  "onboardingStep3Desc": "Erhalten Sie intelligente Empfehlungen zum Geldsparen.",
+  
+  "dashboard": "Dashboard",
+  "routes": "Routen",
+  "vehicles": "Fahrzeuge",
+  "calculator": "Rechner",
+  "history": "Verlauf",
+  "settings": "Einstellungen",
+  
+  "addRoute": "Route Hinzufügen",
+  "addVehicle": "Fahrzeug Hinzufügen",
+  "calculate": "Berechnen",
+  "viewResults": "Ergebnisse Anzeigen",
+  
+  "monthlyCost": "Monatliche Kosten",
+  "yearlyCost": "Jährliche Kosten",
+  "savings": "Einsparungen",
+  "distance": "Entfernung",
+  
+  "error": "Fehler",
+  "success": "Erfolg",
+  "loading": "Laden...",
+  "noData": "Keine Daten"
+}

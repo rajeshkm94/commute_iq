@@ -1,0 +1,719 @@
+{
+  "@@locale": "en",
+  "@@last_modified": "2024-01-01T00:00:00.000Z",
+  
+  "appName": "CommuteIQ",
+  "@appName": {
+    "description": "The application name"
+  },
+  
+  "tagline": "Smart Commute, Smart Savings",
+  "@tagline": {
+    "description": "App tagline"
+  },
+  
+  "welcomeTitle": "Welcome to CommuteIQ",
+  "@welcomeTitle": {
+    "description": "Welcome screen title"
+  },
+  
+  "welcomeSubtitle": "Your AI-powered commute cost analyzer",
+  "@welcomeSubtitle": {
+    "description": "Welcome screen subtitle"
+  },
+  
+  "getStarted": "Get Started",
+  "@getStarted": {
+    "description": "Get started button text"
+  },
+  
+  "next": "Next",
+  "@next": {
+    "description": "Next button text"
+  },
+  
+  "back": "Back",
+  "@back": {
+    "description": "Back button text"
+  },
+  
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip button text"
+  },
+  
+  "done": "Done",
+  "@done": {
+    "description": "Done button text"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+  
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  
+  "add": "Add",
+  "@add": {
+    "description": "Add button text"
+  },
+  
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button text"
+  },
+  
+  "onboardingStep1Title": "Track Your Routes",
+  "@onboardingStep1Title": {
+    "description": "Onboarding step 1 title"
+  },
+  
+  "onboardingStep1Desc": "Add your daily commute routes and let us calculate the real cost of travel.",
+  "@onboardingStep1Desc": {
+    "description": "Onboarding step 1 description"
+  },
+  
+  "onboardingStep2Title": "Compare Vehicles",
+  "@onboardingStep2Title": {
+    "description": "Onboarding step 2 title"
+  },
+  
+  "onboardingStep2Desc": "Add your vehicles or transport modes to compare costs side by side.",
+  "@onboardingStep2Desc": {
+    "description": "Onboarding step 2 description"
+  },
+  
+  "onboardingStep3Title": "AI Recommendations",
+  "@onboardingStep3Title": {
+    "description": "Onboarding step 3 title"
+  },
+  
+  "onboardingStep3Desc": "Get personalized AI-powered recommendations for the best commute option.",
+  "@onboardingStep3Desc": {
+    "description": "Onboarding step 3 description"
+  },
+  
+  "dashboard": "Dashboard",
+  "@dashboard": {
+    "description": "Dashboard page title"
+  },
+  
+  "myRoutes": "My Routes",
+  "@myRoutes": {
+    "description": "Routes page title"
+  },
+  
+  "myVehicles": "My Vehicles",
+  "@myVehicles": {
+    "description": "Vehicles page title"
+  },
+  
+  "calculator": "Calculator",
+  "@calculator": {
+    "description": "Calculator page title"
+  },
+  
+  "results": "Results",
+  "@results": {
+    "description": "Results page title"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  
+  "history": "History",
+  "@history": {
+    "description": "History page title"
+  },
+  
+  "addRoute": "Add Route",
+  "@addRoute": {
+    "description": "Add route button/title"
+  },
+  
+  "editRoute": "Edit Route",
+  "@editRoute": {
+    "description": "Edit route title"
+  },
+  
+  "routeName": "Route Name",
+  "@routeName": {
+    "description": "Route name field label"
+  },
+  
+  "distance": "Distance",
+  "@distance": {
+    "description": "Distance field label"
+  },
+  
+  "oneWayDistance": "One-way Distance",
+  "@oneWayDistance": {
+    "description": "One-way distance label"
+  },
+  
+  "roundTripDistance": "Round-trip Distance",
+  "@roundTripDistance": {
+    "description": "Round-trip distance label"
+  },
+  
+  "startAddress": "Start Address",
+  "@startAddress": {
+    "description": "Start address field label"
+  },
+  
+  "endAddress": "End Address",
+  "@endAddress": {
+    "description": "End address field label"
+  },
+  
+  "trafficLevel": "Traffic Level",
+  "@trafficLevel": {
+    "description": "Traffic level field label"
+  },
+  
+  "trafficLow": "Low",
+  "@trafficLow": {
+    "description": "Low traffic option"
+  },
+  
+  "trafficMedium": "Medium",
+  "@trafficMedium": {
+    "description": "Medium traffic option"
+  },
+  
+  "trafficHigh": "High",
+  "@trafficHigh": {
+    "description": "High traffic option"
+  },
+  
+  "addVehicle": "Add Vehicle",
+  "@addVehicle": {
+    "description": "Add vehicle button/title"
+  },
+  
+  "editVehicle": "Edit Vehicle",
+  "@editVehicle": {
+    "description": "Edit vehicle title"
+  },
+  
+  "vehicleName": "Vehicle Name",
+  "@vehicleName": {
+    "description": "Vehicle name field label"
+  },
+  
+  "transportMode": "Transport Mode",
+  "@transportMode": {
+    "description": "Transport mode field label"
+  },
+  
+  "fuelType": "Fuel Type",
+  "@fuelType": {
+    "description": "Fuel type field label"
+  },
+  
+  "fuelEfficiency": "Fuel Efficiency",
+  "@fuelEfficiency": {
+    "description": "Fuel efficiency field label"
+  },
+  
+  "fuelPrice": "Fuel Price",
+  "@fuelPrice": {
+    "description": "Fuel price field label"
+  },
+  
+  "electricEfficiency": "Electric Efficiency",
+  "@electricEfficiency": {
+    "description": "Electric efficiency field label"
+  },
+  
+  "electricityPrice": "Electricity Price",
+  "@electricityPrice": {
+    "description": "Electricity price field label"
+  },
+  
+  "farePerKm": "Fare per km",
+  "@farePerKm": {
+    "description": "Fare per km field label"
+  },
+  
+  "baseFare": "Base Fare",
+  "@baseFare": {
+    "description": "Base fare field label"
+  },
+  
+  "monthlyPass": "Monthly Pass",
+  "@monthlyPass": {
+    "description": "Monthly pass field label"
+  },
+  
+  "maintenanceCost": "Maintenance Cost",
+  "@maintenanceCost": {
+    "description": "Maintenance cost field label"
+  },
+  
+  "insuranceCost": "Insurance Cost",
+  "@insuranceCost": {
+    "description": "Insurance cost field label"
+  },
+  
+  "parkingCost": "Parking Cost",
+  "@parkingCost": {
+    "description": "Parking cost field label"
+  },
+  
+  "tollCost": "Toll Cost",
+  "@tollCost": {
+    "description": "Toll cost field label"
+  },
+  
+  "calculateCosts": "Calculate Costs",
+  "@calculateCosts": {
+    "description": "Calculate costs button text"
+  },
+  
+  "compareOptions": "Compare Options",
+  "@compareOptions": {
+    "description": "Compare options title"
+  },
+  
+  "selectRoute": "Select Route",
+  "@selectRoute": {
+    "description": "Select route section title"
+  },
+  
+  "selectVehicles": "Select Vehicles",
+  "@selectVehicles": {
+    "description": "Select vehicles section title"
+  },
+  
+  "workDaysPerMonth": "Work Days per Month",
+  "@workDaysPerMonth": {
+    "description": "Work days per month option"
+  },
+  
+  "includeRoundTrip": "Include Round Trip",
+  "@includeRoundTrip": {
+    "description": "Include round trip option"
+  },
+  
+  "dailyCost": "Daily Cost",
+  "@dailyCost": {
+    "description": "Daily cost label"
+  },
+  
+  "monthlyCost": "Monthly Cost",
+  "@monthlyCost": {
+    "description": "Monthly cost label"
+  },
+  
+  "yearlyCost": "Yearly Cost",
+  "@yearlyCost": {
+    "description": "Yearly cost label"
+  },
+  
+  "bestOption": "Best Option",
+  "@bestOption": {
+    "description": "Best option label"
+  },
+  
+  "aiRecommendation": "AI Recommendation",
+  "@aiRecommendation": {
+    "description": "AI recommendation section title"
+  },
+  
+  "co2Emissions": "CO₂ Emissions",
+  "@co2Emissions": {
+    "description": "CO2 emissions label"
+  },
+  
+  "caloriesBurned": "Calories Burned",
+  "@caloriesBurned": {
+    "description": "Calories burned label"
+  },
+  
+  "appearance": "Appearance",
+  "@appearance": {
+    "description": "Appearance settings section"
+  },
+  
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode setting"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language setting"
+  },
+  
+  "preferences": "Preferences",
+  "@preferences": {
+    "description": "Preferences settings section"
+  },
+  
+  "currency": "Currency",
+  "@currency": {
+    "description": "Currency setting"
+  },
+  
+  "safety": "Safety",
+  "@safety": {
+    "description": "Safety settings section"
+  },
+  
+  "emergencyContacts": "Emergency Contacts",
+  "@emergencyContacts": {
+    "description": "Emergency contacts setting"
+  },
+  
+  "crashDetection": "Crash Detection",
+  "@crashDetection": {
+    "description": "Crash detection setting"
+  },
+  
+  "data": "Data",
+  "@data": {
+    "description": "Data settings section"
+  },
+  
+  "backupSync": "Backup & Sync",
+  "@backupSync": {
+    "description": "Backup sync setting"
+  },
+  
+  "clearAllData": "Clear All Data",
+  "@clearAllData": {
+    "description": "Clear all data setting"
+  },
+  
+  "about": "About",
+  "@about": {
+    "description": "About settings section"
+  },
+  
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy link"
+  },
+  
+  "termsOfService": "Terms of Service",
+  "@termsOfService": {
+    "description": "Terms of service link"
+  },
+  
+  "rateApp": "Rate the App",
+  "@rateApp": {
+    "description": "Rate app link"
+  },
+  
+  "upgradeToPro": "Upgrade to Pro",
+  "@upgradeToPro": {
+    "description": "Upgrade to pro button"
+  },
+  
+  "unlimitedAI": "Unlimited AI Recommendations",
+  "@unlimitedAI": {
+    "description": "Pro feature - unlimited AI"
+  },
+  
+  "adFree": "Ad-Free Experience",
+  "@adFree": {
+    "description": "Pro feature - no ads"
+  },
+  
+  "unlimitedRoutes": "Unlimited Routes & Vehicles",
+  "@unlimitedRoutes": {
+    "description": "Pro feature - unlimited items"
+  },
+  
+  "advancedAnalytics": "Advanced Analytics",
+  "@advancedAnalytics": {
+    "description": "Pro feature - analytics"
+  },
+  
+  "cloudBackup": "Cloud Backup & Sync",
+  "@cloudBackup": {
+    "description": "Pro feature - cloud sync"
+  },
+  
+  "prioritySupport": "Priority Support",
+  "@prioritySupport": {
+    "description": "Pro feature - support"
+  },
+  
+  "monthly": "Monthly",
+  "@monthly": {
+    "description": "Monthly subscription"
+  },
+  
+  "yearly": "Yearly",
+  "@yearly": {
+    "description": "Yearly subscription"
+  },
+  
+  "lifetime": "Lifetime",
+  "@lifetime": {
+    "description": "Lifetime purchase"
+  },
+  
+  "noRoutesTitle": "No Routes Yet",
+  "@noRoutesTitle": {
+    "description": "Empty routes title"
+  },
+  
+  "noRoutesMessage": "Add your first commute route to start calculating costs.",
+  "@noRoutesMessage": {
+    "description": "Empty routes message"
+  },
+  
+  "noVehiclesTitle": "No Vehicles Yet",
+  "@noVehiclesTitle": {
+    "description": "Empty vehicles title"
+  },
+  
+  "noVehiclesMessage": "Add your first vehicle to start calculating commute costs.",
+  "@noVehiclesMessage": {
+    "description": "Empty vehicles message"
+  },
+  
+  "noHistoryTitle": "No History Yet",
+  "@noHistoryTitle": {
+    "description": "Empty history title"
+  },
+  
+  "noHistoryMessage": "Your commute trips will appear here as you log them.",
+  "@noHistoryMessage": {
+    "description": "Empty history message"
+  },
+  
+  "error": "Error",
+  "@error": {
+    "description": "Error title"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading text"
+  },
+  
+  "setAsDefault": "Set as Default",
+  "@setAsDefault": {
+    "description": "Set as default option"
+  },
+  
+  "default_": "Default",
+  "@default_": {
+    "description": "Default badge text"
+  },
+  
+  "car": "Car",
+  "@car": {
+    "description": "Car transport mode"
+  },
+  
+  "motorcycle": "Motorcycle",
+  "@motorcycle": {
+    "description": "Motorcycle transport mode"
+  },
+  
+  "scooter": "Scooter",
+  "@scooter": {
+    "description": "Scooter transport mode"
+  },
+  
+  "bus": "Bus",
+  "@bus": {
+    "description": "Bus transport mode"
+  },
+  
+  "train": "Train",
+  "@train": {
+    "description": "Train transport mode"
+  },
+  
+  "metro": "Metro",
+  "@metro": {
+    "description": "Metro transport mode"
+  },
+  
+  "auto": "Auto Rickshaw",
+  "@auto": {
+    "description": "Auto rickshaw transport mode"
+  },
+  
+  "taxi": "Taxi/Cab",
+  "@taxi": {
+    "description": "Taxi transport mode"
+  },
+  
+  "bicycle": "Bicycle",
+  "@bicycle": {
+    "description": "Bicycle transport mode"
+  },
+  
+  "walking": "Walking",
+  "@walking": {
+    "description": "Walking transport mode"
+  },
+  
+  "petrol": "Petrol",
+  "@petrol": {
+    "description": "Petrol fuel type"
+  },
+  
+  "diesel": "Diesel",
+  "@diesel": {
+    "description": "Diesel fuel type"
+  },
+  
+  "cng": "CNG",
+  "@cng": {
+    "description": "CNG fuel type"
+  },
+  
+  "electric": "Electric",
+  "@electric": {
+    "description": "Electric fuel type"
+  },
+  
+  "hybrid": "Hybrid",
+  "@hybrid": {
+    "description": "Hybrid fuel type"
+  },
+  
+  "sosActivated": "SOS Activated",
+  "@sosActivated": {
+    "description": "SOS activated notification"
+  },
+  
+  "contactingEmergency": "Contacting emergency contact...",
+  "@contactingEmergency": {
+    "description": "SOS contacting message"
+  },
+  
+  "addContact": "Add Contact",
+  "@addContact": {
+    "description": "Add contact button"
+  },
+  
+  "contactName": "Contact Name",
+  "@contactName": {
+    "description": "Contact name field"
+  },
+  
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number field"
+  },
+  
+  "relationship": "Relationship",
+  "@relationship": {
+    "description": "Relationship field"
+  },
+  
+  "primaryContact": "Primary Contact",
+  "@primaryContact": {
+    "description": "Primary contact badge"
+  },
+  
+  "deleteContact": "Delete Contact",
+  "@deleteContact": {
+    "description": "Delete contact option"
+  },
+  
+  "call": "Call",
+  "@call": {
+    "description": "Call button"
+  },
+  
+  "message": "Message",
+  "@message": {
+    "description": "Message button"
+  },
+  
+  "testSOS": "Test SOS",
+  "@testSOS": {
+    "description": "Test SOS button"
+  },
+  
+  "share": "Share",
+  "@share": {
+    "description": "Share button"
+  },
+  
+  "kmPerLiter": "km/L",
+  "@kmPerLiter": {
+    "description": "km per liter unit"
+  },
+  
+  "kmPerKwh": "km/kWh",
+  "@kmPerKwh": {
+    "description": "km per kWh unit"
+  },
+  
+  "perKm": "/km",
+  "@perKm": {
+    "description": "Per km suffix"
+  },
+  
+  "perMonth": "/month",
+  "@perMonth": {
+    "description": "Per month suffix"
+  },
+  
+  "perYear": "/year",
+  "@perYear": {
+    "description": "Per year suffix"
+  },
+  
+  "perDay": "/day",
+  "@perDay": {
+    "description": "Per day suffix"
+  },
+  
+  "km": "km",
+  "@km": {
+    "description": "Kilometer unit"
+  },
+  
+  "kgCo2": "kg CO₂",
+  "@kgCo2": {
+    "description": "kg CO2 unit"
+  },
+  
+  "kcal": "kcal",
+  "@kcal": {
+    "description": "Kilocalories unit"
+  },
+  
+  "comingSoon": "Coming Soon!",
+  "@comingSoon": {
+    "description": "Coming soon message"
+  },
+  
+  "featureNotAvailable": "This feature is not available yet.",
+  "@featureNotAvailable": {
+    "description": "Feature not available message"
+  }
+}

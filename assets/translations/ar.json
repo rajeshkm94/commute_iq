@@ -1,0 +1,50 @@
+{
+  "@@locale": "ar",
+  "@@last_modified": "2026-02-04T00:00:00.000Z",
+  
+  "appName": "CommuteIQ",
+  "tagline": "تنقل ذكي، توفير ذكي",
+  "welcomeTitle": "مرحبًا بك في CommuteIQ",
+  "welcomeSubtitle": "محلل تكلفة التنقل المدعوم بالذكاء الاصطناعي",
+  
+  "getStarted": "ابدأ",
+  "next": "التالي",
+  "back": "رجوع",
+  "skip": "تخطي",
+  "done": "تم",
+  "cancel": "إلغاء",
+  "save": "حفظ",
+  "delete": "حذف",
+  "edit": "تحرير",
+  "add": "إضافة",
+  "confirm": "تأكيد",
+  
+  "onboardingStep1Title": "تتبع مساراتك",
+  "onboardingStep1Desc": "أضف مسارات تنقلك اليومية ودعنا نحسب التكلفة الحقيقية.",
+  "onboardingStep2Title": "قارن المركبات",
+  "onboardingStep2Desc": "أضف مركباتك أو وسائل النقل لمقارنة التكاليف.",
+  "onboardingStep3Title": "توصيات الذكاء الاصطناعي",
+  "onboardingStep3Desc": "احصل على توصيات ذكية لتوفير المال.",
+  
+  "dashboard": "لوحة التحكم",
+  "routes": "المسارات",
+  "vehicles": "المركبات",
+  "calculator": "الآلة الحاسبة",
+  "history": "التاريخ",
+  "settings": "الإعدادات",
+  
+  "addRoute": "إضافة مسار",
+  "addVehicle": "إضافة مركبة",
+  "calculate": "احسب",
+  "viewResults": "عرض النتائج",
+  
+  "monthlyCost": "التكلفة الشهرية",
+  "yearlyCost": "التكلفة السنوية",
+  "savings": "التوفير",
+  "distance": "المسافة",
+  
+  "error": "خطأ",
+  "success": "نجاح",
+  "loading": "جار التحميل...",
+  "noData": "لا توجد بيانات"
+}

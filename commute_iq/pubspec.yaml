@@ -1,0 +1,12 @@
+name: commute_iq
+description: A Flutter application for commuting
+dependencies:
+  flutter:
+    sdk: flutter
+  integration_test: ^2.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test: ^2.0.0
+flutter:
+  uses-material-design: true
